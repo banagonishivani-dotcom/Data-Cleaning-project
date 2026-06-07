@@ -1,0 +1,19 @@
+import java.util.HashSet;
+import java.util.Set;
+
+public class DataCleaning {
+    public static void main(String[] args) {
+        String[] data = {"Shivani", "Ravi", "Shivani", "Anu"};
+
+        Set<String> cleanedData = new HashSet<>();
+
+        for (String record : data) {
+            cleanedData.add(record);
+        }
+
+        System.out.println("Cleaned Data:");
+        for (String record : cleanedData) {
+            System.out.println(record);
+        }
+    }
+}
