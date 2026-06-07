@@ -1,0 +1,17 @@
+# Data Cleaning & Structural Validation
+
+## Objective
+Transform raw data into a reliable format for analysis.
+
+## Tasks Performed
+- Removed duplicate records
+- Handled missing values
+- Standardized data formats
+- Preserved data integrity
+
+## Tools
+- Java
+- GitHub
+
+## Author
+Shivani
